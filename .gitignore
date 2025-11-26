@@ -1,0 +1,17 @@
+# 1. Ignore Database Files (Privacy & Conflicts)
+*.db
+*.sqlite3
+
+# 2. Ignore Python Cache (Junk files)
+__pycache__/
+*.pyc
+
+# 3. Ignore Virtual Environments (System specific)
+venv/
+env/
+
+# 4. Ignore Streamlit Secrets (Security)
+.streamlit/secrets.toml
+
+# 5. Ignore VS Code Settings (Personal preferences)
+.vscode/
